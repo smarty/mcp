@@ -4,7 +4,8 @@
   "description": "Verify, standardize, and enrich US and international addresses with Smarty's address APIs.",
   "mcpServers": {
     "smarty": {
-      "httpUrl": "https://mcp.api.smarty.com",
+      "type": "http",
+      "url": "https://mcp.api.smarty.com",
       "oauth": {
         "enabled": true,
         "clientId": "3EaLZKxnJacPzqkNxoIG6X5mIEJsDdAg",
