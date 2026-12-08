@@ -57,16 +57,6 @@ Use ChatGPT on the web.
 
 In a workspace, an admin can add the plugin for everyone. Go to the **Admin console**, then select **Plugins > Add > Create MCP plugin**.
 
-### Gemini CLI
-
-Run this command:
-
-```sh
-gemini extensions install https://github.com/smarty/mcp
-```
-
-Then, in Gemini CLI, run `/mcp auth smarty` and sign in to Smarty in your browser. The sign-in needs a browser on the same computer. It does not work over SSH or in a container.
-
 ### Antigravity
 
 Run this command:

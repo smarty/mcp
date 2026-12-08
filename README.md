@@ -2,7 +2,7 @@
 
 Use Smarty's address APIs from your AI assistant. The Smarty MCP server lets an assistant verify, standardize, and enrich US and international addresses.
 
-This repository holds the Gemini CLI extension and the Antigravity plugin for the Smarty MCP server. The server itself is hosted by Smarty at `https://mcp.api.smarty.com`.
+This repository holds the Antigravity plugin for the Smarty MCP server. The server itself is hosted by Smarty at `https://mcp.api.smarty.com`.
 
 ## Before you start
 
@@ -13,18 +13,6 @@ This repository holds the Gemini CLI extension and the Antigravity plugin for th
 When you sign in, Smarty shows a consent page. The page names the assistant and the access that it asks for. Select **Allow** to continue.
 
 ## Install
-
-### Gemini CLI
-
-Run this command in a shell, not inside Gemini CLI:
-
-```sh
-gemini extensions install https://github.com/smarty/mcp
-```
-
-Then, in Gemini CLI, run `/mcp auth smarty` and sign in to Smarty in your browser.
-
-The sign-in needs a browser on the same computer. It does not work over SSH or in a container.
 
 ### Antigravity
 
@@ -78,12 +66,11 @@ Each address that a tool looks up uses one lookup from your Smarty subscription.
 | The assistant asks you to sign in again | The sign-in ends after 24 hours without use. It can also end when the assistant refreshes its access twice at the same time. | Sign in again. |
 | A tool returns a license error | Your account has no license for that tool's API. | Add the license to your account, or use a different tool. |
 | "Smarty does not support sign-in from this app yet." | Smarty does not accept sign-in from that assistant. | [Contact Smarty support](https://www.smarty.com/contact/support) and name the assistant. |
-| Gemini CLI does not open a browser | Gemini CLI runs over SSH or in a container. | Run Gemini CLI on a computer that has a browser. |
 
 ## Remove
 
 ```sh
-gemini extensions uninstall smarty
+agy plugin uninstall smarty
 ```
 
 ## Support
