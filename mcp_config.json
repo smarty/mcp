@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://mcp.api.smarty.com",
+      "oauth": {
+        "clientId": "vw7Z5piRV4Dpwea5p2SX_qAFCULCCKxM"
+      }
+    }
+  }
+}

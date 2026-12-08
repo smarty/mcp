@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "smarty",
+  "displayName": "Smarty",
+  "version": "0.1.0",
+  "description": "Verify, standardize, and enrich US and international addresses with Smarty's address APIs.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Verify and standardize this address: 1600 Pennsylvania Ave NW, Washington, DC",
+    "Which cities and counties does ZIP code 84604 cover?",
+    "What is the nearest address to latitude 40.2969, longitude -111.6946?"
+  ],
+  "author": {
+    "name": "Smarty",
+    "url": "https://www.smarty.com"
+  },
+  "homepage": "https://www.smarty.com/docs/mcp",
+  "repository": "https://github.com/smarty/mcp",
+  "license": "MIT",
+  "keywords": ["address", "address-verification", "geocoding", "zip-code"]
+}
