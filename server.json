@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.smarty/mcp",
+  "title": "Smarty",
+  "description": "Verify, standardize, and enrich US and international addresses with Smarty's address APIs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.smarty.com/docs/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.api.smarty.com"
+    }
+  ]
+}
