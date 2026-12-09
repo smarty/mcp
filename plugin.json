@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "smarty",
   "displayName": "Smarty",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Verify, standardize, and enrich US and international addresses with Smarty's address APIs.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
