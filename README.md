@@ -1,8 +1,10 @@
 # Smarty MCP
 
+[![HOL Guard Scanner](https://img.shields.io/badge/HOL%20Guard-passing-00a67e)](https://github.com/hashgraph-online/hol-guard)
+
 Use Smarty's address APIs from your AI assistant. The Smarty MCP server lets an assistant verify, standardize, and enrich US and international addresses.
 
-This repository holds the Antigravity plugin for the Smarty MCP server. The server itself is hosted by Smarty at `https://mcp.api.smarty.com`.
+This repository holds the plugins and the configuration files for the Smarty MCP server. The server itself is hosted by Smarty at `https://mcp.api.smarty.com`.
 
 ## Before you start
 
@@ -24,9 +26,39 @@ agy plugin install https://github.com/smarty/mcp
 
 Then use a Smarty tool, and sign in to Smarty when Antigravity asks you to.
 
+### Claude Code
+
+Use Claude Code 2.1.275 or later. In Claude Code, run this command:
+
+```
+/plugin install smarty --marketplace smarty/mcp
+```
+
+Then run `/mcp`, select **smarty**, and sign in to Smarty in your browser.
+
+### Grok
+
+Run this command:
+
+```sh
+grok plugin install smarty/mcp --trust
+```
+
+Then use a Smarty tool, and sign in to Smarty when Grok asks you to.
+
+### Kimi Code
+
+In Kimi Code, run this command:
+
+```
+/plugins install https://github.com/smarty/mcp
+```
+
+Then run `/reload`, and sign in to Smarty when Kimi Code asks you to.
+
 ### Other assistants
 
-Claude, Claude Code, ChatGPT, and VS Code (GitHub Copilot) connect to the server URL directly. They do not use this repository. See [smarty.com/docs/mcp](https://www.smarty.com/docs/mcp) for the steps.
+Claude, ChatGPT, and VS Code (GitHub Copilot) connect to the server URL directly. They do not use this repository. See [smarty.com/docs/mcp](https://www.smarty.com/docs/mcp) for the steps.
 
 If you enter the server URL yourself, enter `https://mcp.api.smarty.com` exactly, with no slash at the end.
 
@@ -69,8 +101,16 @@ Each address that a tool looks up uses one lookup from your Smarty subscription.
 
 ## Remove
 
+Antigravity:
+
 ```sh
 agy plugin uninstall smarty
+```
+
+Claude Code:
+
+```sh
+claude plugin uninstall smarty@smarty-mcp
 ```
 
 ## Support

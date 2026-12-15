@@ -1,0 +1,16 @@
+{
+  "identifier": "smarty-mcp",
+  "name": "Smarty",
+  "version": "1.0.0",
+  "description": "Verify, standardize, and enrich US and international addresses with Smarty's address APIs.",
+  "author": "Smarty",
+  "authorUrl": "https://www.smarty.com",
+  "homepage": "https://www.smarty.com/docs/mcp",
+  "icon": "https://raw.githubusercontent.com/smarty/mcp/master/assets/logo.png",
+  "cloudEndpoint": "https://mcp.api.smarty.com",
+  "category": "tools",
+  "tags": ["address", "address-verification", "geocoding", "zip-code"],
+  "tools": [],
+  "prompts": [],
+  "resources": []
+}
