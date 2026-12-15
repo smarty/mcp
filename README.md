@@ -1,6 +1,6 @@
 # Smarty MCP
 
-[![HOL Guard Scanner](https://img.shields.io/badge/HOL%20Guard-passing-00a67e)](https://github.com/hashgraph-online/hol-guard)
+[![HOL Plugin Scanner](https://github.com/smarty/mcp/actions/workflows/plugin-scanner.yml/badge.svg?branch=master)](https://github.com/smarty/mcp/actions/workflows/plugin-scanner.yml)
 
 Use Smarty's address APIs from your AI assistant. The Smarty MCP server lets an assistant verify, standardize, and enrich US and international addresses.
 
@@ -112,6 +112,20 @@ Claude Code:
 ```sh
 claude plugin uninstall smarty@smarty-mcp
 ```
+
+Grok:
+
+```sh
+grok plugin uninstall smarty
+```
+
+Kimi Code:
+
+```
+/plugins remove smarty
+```
+
+Then run `/reload`.
 
 ## Support
 
