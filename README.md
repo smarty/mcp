@@ -115,6 +115,12 @@ Claude Code:
 claude plugin uninstall smarty@smarty-mcp
 ```
 
+The installation also added the `smarty-mcp` marketplace. To remove it, run this command:
+
+```sh
+claude plugin marketplace remove smarty-mcp
+```
+
 Grok:
 
 ```sh

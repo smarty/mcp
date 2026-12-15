@@ -19,11 +19,21 @@ files=(
   lhm.plugin.json
 )
 
+# The form that every version must have.
+pattern='^[0-9]+\.[0-9]+\.[0-9]+$'
+
 check() {
   local expected actual status=0
-  expected=$(jq -er .version "${files[0]}")
+  if ! expected=$(jq -er '.version | strings' "${files[0]}"); then
+    echo "::error file=${files[0]}::No version found"
+    return 1
+  fi
+  if ! [[ $expected =~ $pattern ]]; then
+    echo "::error file=${files[0]}::Version \"$expected\" does not have the form 1.2.3"
+    return 1
+  fi
   for file in "${files[@]}"; do
-    if ! actual=$(jq -er .version "$file"); then
+    if ! actual=$(jq -er '.version | strings' "$file"); then
       echo "::error file=$file::No version found"
       status=1
     elif [ "$actual" != "$expected" ]; then
@@ -46,18 +56,22 @@ if [ "$1" = "--check" ]; then
 fi
 
 version=$1
-if ! [[ $version =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+if ! [[ $version =~ $pattern ]]; then
   echo "The version must have the form 1.2.3. You gave: $version" >&2
   exit 2
 fi
 
+# Examine every file before the first write, so that a failure changes nothing.
 for file in "${files[@]}"; do
-  # Replace the value in place to keep the layout of the file.
   count=$(grep -c '^  "version": "' "$file" || true)
   if [ "$count" -ne 1 ]; then
     echo "$file: expected one top-level version line, found $count" >&2
     exit 1
   fi
+done
+
+for file in "${files[@]}"; do
+  # Replace the value in place to keep the layout of the file.
   VERSION=$version perl -pi -e 's/^(  "version": ")[^"]*(")/$1$ENV{VERSION}$2/' "$file"
 done
 
