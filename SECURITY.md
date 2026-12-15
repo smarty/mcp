@@ -18,7 +18,11 @@ Smarty supports the latest release of this repository. The hosted server always 
 
 Do not open a public issue or a pull request for a security problem.
 
-[Contact Smarty support](https://www.smarty.com/contact/support) and tell us that the report is about security. Include this data:
+[Report the vulnerability privately on GitHub](https://github.com/smarty/mcp/security/advisories/new). Only you and the Smarty maintainers can see the report.
+
+If you cannot use GitHub, [contact Smarty support](https://www.smarty.com/contact/support) and tell us that the report is about security.
+
+Include this data:
 
 - A description of the problem and its possible effect.
 - The steps to reproduce the problem.

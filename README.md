@@ -36,6 +36,8 @@ Use Claude Code 2.1.275 or later. In Claude Code, run this command:
 
 Then run `/mcp`, select **smarty**, and sign in to Smarty in your browser.
 
+If you added the server before with `claude mcp add`, remove that entry first. If you do not, Claude Code shows the server two times. Run `claude mcp remove smarty`.
+
 ### Grok
 
 Run this command:

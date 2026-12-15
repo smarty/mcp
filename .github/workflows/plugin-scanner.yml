@@ -25,5 +25,5 @@ jobs:
       - uses: hashgraph-online/ai-plugin-scanner-action@a422069fd3541d5c0572bf75f93ea9d54eadef64 # v1.2.826
         with:
           plugin_dir: "."
-          min_score: 75
-          fail_on_severity: none
+          min_score: 90
+          fail_on_severity: high
