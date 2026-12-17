@@ -1,0 +1,15 @@
+{
+  "name": "smarty-mcp",
+  "owner": {
+    "name": "Smarty",
+    "url": "https://www.smarty.com"
+  },
+  "description": "The Smarty plugin for Claude Code.",
+  "plugins": [
+    {
+      "name": "smarty",
+      "source": "./",
+      "description": "Verify, standardize, and enrich US and international addresses with Smarty's address APIs."
+    }
+  ]
+}

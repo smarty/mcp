@@ -1,8 +1,10 @@
 # Smarty MCP
 
+[![HOL Plugin Scanner](https://github.com/smarty/mcp/actions/workflows/plugin-scanner.yml/badge.svg?branch=master)](https://github.com/smarty/mcp/actions/workflows/plugin-scanner.yml)
+
 Use Smarty's address APIs from your AI assistant. The Smarty MCP server lets an assistant verify, standardize, and enrich US and international addresses.
 
-This repository holds the Antigravity plugin for the Smarty MCP server. The server itself is hosted by Smarty at `https://mcp.api.smarty.com`.
+This repository holds the plugins and the configuration files for the Smarty MCP server. The server itself is hosted by Smarty at `https://mcp.api.smarty.com`.
 
 ## Before you start
 
@@ -24,9 +26,41 @@ agy plugin install https://github.com/smarty/mcp
 
 Then use a Smarty tool, and sign in to Smarty when Antigravity asks you to.
 
+### Claude Code
+
+Use Claude Code 2.1.275 or later. In Claude Code, run this command:
+
+```
+/plugin install smarty --marketplace smarty/mcp
+```
+
+Then run `/mcp`, select **smarty**, and sign in to Smarty in your browser.
+
+If you added the server before with `claude mcp add`, remove that entry first. If you do not, Claude Code shows the server two times. Run `claude mcp remove smarty`.
+
+### Grok
+
+Run this command:
+
+```sh
+grok plugin install smarty/mcp --trust
+```
+
+Then use a Smarty tool, and sign in to Smarty when Grok asks you to.
+
+### Kimi Code
+
+In Kimi Code, run this command:
+
+```
+/plugins install https://github.com/smarty/mcp
+```
+
+Then run `/reload`, and sign in to Smarty when Kimi Code asks you to.
+
 ### Other assistants
 
-Claude, Claude Code, ChatGPT, and VS Code (GitHub Copilot) connect to the server URL directly. They do not use this repository. See [smarty.com/docs/mcp](https://www.smarty.com/docs/mcp) for the steps.
+Claude, ChatGPT, and VS Code (GitHub Copilot) connect to the server URL directly. They do not use this repository. See [smarty.com/docs/mcp](https://www.smarty.com/docs/mcp) for the steps.
 
 If you enter the server URL yourself, enter `https://mcp.api.smarty.com` exactly, with no slash at the end.
 
@@ -69,9 +103,37 @@ Each address that a tool looks up uses one lookup from your Smarty subscription.
 
 ## Remove
 
+Antigravity:
+
 ```sh
 agy plugin uninstall smarty
 ```
+
+Claude Code:
+
+```sh
+claude plugin uninstall smarty@smarty-mcp
+```
+
+The installation also added the `smarty-mcp` marketplace. To remove it, run this command:
+
+```sh
+claude plugin marketplace remove smarty-mcp
+```
+
+Grok:
+
+```sh
+grok plugin uninstall smarty
+```
+
+Kimi Code:
+
+```
+/plugins remove smarty
+```
+
+Then run `/reload`.
 
 ## Support
 

@@ -34,13 +34,21 @@ Each member then goes to **Customize > Connectors**, finds Smarty, and selects *
 
 ### Claude Code
 
-Run this command:
+Use Claude Code 2.1.275 or later. In Claude Code, run this command:
+
+```
+/plugin install smarty --marketplace smarty/mcp
+```
+
+Then run `/mcp`, select **smarty**, and sign in to Smarty in your browser.
+
+You can also add the server without the plugin:
 
 ```sh
 claude mcp add --transport http smarty --scope user https://mcp.api.smarty.com
 ```
 
-Then, in Claude Code, run `/mcp`, select **smarty**, and sign in to Smarty in your browser.
+Use only one of these methods. If you use both, Claude Code shows the server two times.
 
 ### ChatGPT
 

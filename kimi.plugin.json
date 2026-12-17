@@ -1,0 +1,23 @@
+{
+  "name": "smarty",
+  "version": "1.0.0",
+  "description": "Verify, standardize, and enrich US and international addresses with Smarty's address APIs.",
+  "author": {
+    "name": "Smarty",
+    "url": "https://www.smarty.com"
+  },
+  "homepage": "https://www.smarty.com/docs/mcp",
+  "license": "MIT",
+  "keywords": ["address", "address-verification", "geocoding", "zip-code"],
+  "interface": {
+    "displayName": "Smarty",
+    "shortDescription": "Verify, standardize, and enrich addresses",
+    "developerName": "Smarty",
+    "websiteURL": "https://www.smarty.com/docs/mcp"
+  },
+  "mcpServers": {
+    "smarty": {
+      "url": "https://mcp.api.smarty.com"
+    }
+  }
+}

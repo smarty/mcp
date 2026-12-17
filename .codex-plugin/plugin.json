@@ -1,0 +1,33 @@
+{
+  "name": "smarty",
+  "version": "1.0.0",
+  "description": "Verify, standardize, and enrich US and international addresses with Smarty's address APIs.",
+  "author": {
+    "name": "Smarty",
+    "url": "https://www.smarty.com"
+  },
+  "homepage": "https://www.smarty.com/docs/mcp",
+  "repository": "https://github.com/smarty/mcp",
+  "license": "MIT",
+  "keywords": ["address", "address-verification", "geocoding", "zip-code"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Smarty",
+    "shortDescription": "Verify, standardize, and enrich addresses",
+    "longDescription": "Use Smarty's address APIs from your assistant. Verify and standardize US and international addresses, look up ZIP Codes, find the addresses near a location, and get property, census, unit, and business data for an address. You sign in with your Smarty account. You do not need an API key.",
+    "developerName": "Smarty",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "defaultPrompt": [
+      "Verify and standardize this address: 1600 Pennsylvania Ave NW, Washington, DC",
+      "Which cities and counties does ZIP code 84604 cover?",
+      "What is the nearest address to latitude 40.2969, longitude -111.6946?"
+    ],
+    "websiteURL": "https://www.smarty.com/docs/mcp",
+    "privacyPolicyURL": "https://www.smarty.com/legal/privacy-policy",
+    "termsOfServiceURL": "https://www.smarty.com/legal/subscription-agreement",
+    "screenshots": [],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
